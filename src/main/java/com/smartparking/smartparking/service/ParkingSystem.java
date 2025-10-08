@@ -46,6 +46,6 @@ public class ParkingSystem {
     }
 
     public String printReport() {
-        return "Total vehicles: " + vehicles.size() + " | Total earnings: $" + totalEarnings;
+        return "Total vehicles: " + vehicles.size() + " | Total earnings: " + totalEarnings;
     }
 }
